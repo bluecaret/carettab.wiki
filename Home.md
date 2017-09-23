@@ -6,4 +6,5 @@ CaretTab is an ongoing project, I will be adding new features periodically. If y
 
 ***
 
+* [View changelog](https://github.com/bluecaret/carettab/wiki/Changelog)
 * [Install on Google Chrome](https://chrome.google.com/webstore/detail/carettab-new-tab-clock-an/cojpndognjdcakkimaloeealehpkljna)
