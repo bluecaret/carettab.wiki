@@ -1,5 +1,8 @@
 ## Changelog
 
+### 2.1.2 (09/22/2017)
+- Updated timezone list (Thanks Spidamoo!)
+
 ### 2.1.1 (07/16/2017)
 - Fixed GitHub search bug.
 
