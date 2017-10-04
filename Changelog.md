@@ -1,5 +1,8 @@
 ## Changelog
 
+### 2.1.4 (09/22/2017)
+- Firefox support added.
+
 ### 2.1.2 (09/22/2017)
 - Updated timezone list (Thanks Spidamoo!)
 
