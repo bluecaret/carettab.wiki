@@ -1,5 +1,10 @@
 ## Changelog
 
+### 2.2.1 (10/15/2017)
+- Multiple languages now supported! Current supported languages: English, French, Chinese (Simplified & Traditional), Japanese, German. Automatic translation is based on your browser settings (the ability to set the language in the extension will come later).
+- Added timezone for Arizona (Mountain Standard Time).
+- Re-added to Firefox store.
+
 ### 2.1.4 (10/03/2017)
 - Firefox support added.
 
