@@ -1,6 +1,6 @@
 ## Changelog
 
-### 2.2.2 (10/15/2017)
+### 2.2.2 (11/21/2017)
 - Fixed bug that prevented settings toggle from being clicked on Firefox for Linux/Mac
 - Added close button to status (installed/updated) message
 - Added Russian translation and corrected some others.
