@@ -1,5 +1,11 @@
 ## Changelog
 
+### 2.2.2 (10/15/2017)
+- Fixed bug that prevented settings toggle from being clicked on Firefox for Linux/Mac
+- Added close button to status (installed/updated) message
+- Added Russian translation and corrected some others.
+- Added survey upon uninstall.
+
 ### 2.2.1 (10/15/2017)
 - Multiple languages now supported! Current supported languages: English, French, Chinese (Simplified & Traditional), Japanese, German. Automatic translation is based on your browser settings (the ability to set the language in the extension will come later).
 - Added timezone for Arizona (Mountain Standard Time).
