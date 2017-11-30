@@ -1,5 +1,8 @@
 ## Changelog
 
+### 2.3.1 (11/29/2017)
+- Fixed color of links to match theme.
+
 ### 2.3.0 (11/29/2017)
 - Infinite Links: Now you can create an unlimited number of links!
 - Fixed bug that prevented links being clicked on Firefox for Linux/Mac
