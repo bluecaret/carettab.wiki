@@ -1,5 +1,9 @@
 ## Changelog
 
+### 2.3.0 (11/29/2017)
+- Infinite Links: Now you can create an unlimited number of links!
+- Fixed bug that prevented links being clicked on Firefox for Linux/Mac
+
 ### 2.2.2 (11/21/2017)
 - Fixed bug that prevented settings toggle from being clicked on Firefox for Linux/Mac
 - Added close button to status (installed/updated) message
