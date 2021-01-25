@@ -1,5 +1,25 @@
 ## Changelog
 
+### 3.1.0 (01/25/2021)
+- Updated moment.js script for more accurate times in various time zones.
+- Fixed default background to be based on web browser theme to avoid bright flickers as page loads.
+- Allow restoring of old Quick Links from v2 at any time via the Quick Links settings (if no quick links were found from that version, nothing will display).
+- Only require extra permissions if using bookmarks bar/quick links.
+- Fix issue that prevented v3 of extension from being published to Firefox.
+- Now available on Microsoft Edge!
+
+### 3.0.0 (08/23/2020)
+- CaretTab has been recreated from scratch to improve performance and stability!
+- Clocks now have full customization! You can now set all settings on all clocks, give it a try!
+- Change the order of clocks and quick links.
+- More size options. Now most elements can be resized individually.
+- Wallpaper options! Use some provided textures or your own custom image.
+- Use any font installed on your machine!
+- Display your browser's bookmarks bar on the new tab page.
+- Lots more! take a look around and try things out.
+- Let's go over some important information and what's new.
+- This update changes the way settings are saved as well as changes a lot of features. Unfortunately due to these differences and to save on development time, not all settings can be saved. You will need to apply your settings again. I apologize for the inconvenience this causes but I promise the update will be worth it! To help with the transition, your Quick Links can be imported using the button below. Please copy the list of links shown as a backup in case import fails.
+
 ### 2.3.1 (11/29/2017)
 - Fixed color of links to match theme.
 
