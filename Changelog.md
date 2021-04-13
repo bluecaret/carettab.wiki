@@ -1,5 +1,16 @@
 ## Changelog
 
+### 3.2.0 (04/12/2021)
+- Added GMT offset timezones
+- Added ability to use ISO standard for week numbers
+- Added option to always display hour in two digits
+- Added ability to hide the settings button
+- Added option to change the search bar's label
+- Changed default search within CaretTab to Yahoo.
+- Disabled dynamic scaling by default
+- Updated timezone data
+- Bug fixes
+
 ### 3.1.0 (01/25/2021)
 - Updated moment.js script for more accurate times in various time zones.
 - Fixed default background to be based on web browser theme to avoid bright flickers as page loads.
