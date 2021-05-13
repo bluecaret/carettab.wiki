@@ -1,5 +1,13 @@
 ## Changelog
 
+### 3.3.1 (05/12/2021)
+- Adjusted logo and settings toggle button.
+
+### 3.3.0 (04/26/2021)
+- Added keyboard shortcuts to Quick Links. Now you can quickly load the first 10 quick links using a keyboard shortcut. Hover over a quick link to see what the shortcut is. You must tab out of the address bar first so the new tab page is in focus.
+- Clicking the custom background preview will now remove the background.
+- Added CaretTab logo to bottom corner. This can be turned off within the extra settings menu.
+
 ### 3.2.0 (04/12/2021)
 - Added GMT offset timezones
 - Added ability to use ISO standard for week numbers
