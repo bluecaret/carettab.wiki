@@ -1,5 +1,15 @@
 ## Changelog
 
+### 3.4.0 (06/01/2021)
+- Updated settings menu! The settings menu has been overhauled to be cleaner, simpler, and easier to use.
+- Dark mode! The settings panel will now display in a dark mode based on your preference set in your operating system.
+- More translations! Now available in Italian, Portuguese, Swedish, Urdu, and Chinese (traditional)
+- Restructured storage for settings to avoid storage limits (this should fix some "white screen" bugs some users have experienced). Your previous settings will be migrated to the new structure automatically.
+- Improved the "white flash" bug when loading a new tab. The flash should be much less obvious especially in dark mode.
+- Added analytics to help improve CaretTab. You can opt-in or opt-out of this at any time.
+- Removed search box background color when selecting from autofill.
+- Added debugging messages
+
 ### 3.3.1 (05/12/2021)
 - Adjusted logo and settings toggle button.
 
