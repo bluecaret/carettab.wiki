@@ -1,6 +1,8 @@
 ## Changelog
 
 ### 3.5.0 (08/21/2021)
+Special thanks to @Ruandv for work on the COVID-19 widget, binary clock, and other features in this update!!
+
 - Weather widget: The much requested, long awaited, weather widget is finally here! Get all the weather data you need at a glance with both current weather and a forecast. Like always, lots of customization available!
 - COVID-19 data widget: Now you can track COVID statistics by country on your New Tab.
 - Binary clock: Show off your nerd pride and read time like a machine!
