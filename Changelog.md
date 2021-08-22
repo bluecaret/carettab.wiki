@@ -1,5 +1,29 @@
 ## Changelog
 
+### 3.5.0 (08/21/2021)
+- Weather widget: The much requested, long awaited, weather widget is finally here! Get all the weather data you need at a glance with both current weather and a forecast. Like always, lots of customization available!
+- COVID-19 data widget: Now you can track COVID statistics by country on your New Tab.
+- Binary clock: Show off your nerd pride and read time like a machine!
+- Random message: You can now add multiple custom messages to a list and have a random one display on every new tab!
+- Duplicate clocks: Want a second clock setup exactly the same way but with a different time zone? Duplicate it!
+- Place widgets anywhere: New position options for all widgets! Now you can place each widget in different locations on the screen. Place the quick links on the bottom, move the clock to the top corner, the choice is yours!
+- Backup and restore: Backup and restore your settings with a new Export/Import option!
+- Disable selection: Added option to disable text selection! No more accidental highlighting.
+- Date delimiter dimming: Added option to dim the delimiter on the short date.
+- Many size options have greater range to select from.
+- Added extension version number to settings panel
+- Removed logo from corner
+- Adjusted some default settings
+- Improved help text for several settings
+- Translation improvements
+- Added preview option in the settings panel that will hide the panel while hovering over the button.
+- Fixed bug preventing patterns from displaying in certain situations.
+- Fixed occasional 404 error for background images.
+- Fixed issue where bookmarks wouldn't display when enabling bookmarks bar.
+- Fixed display bug in bookmarks bar.
+- Fixed ability to search with special characters.
+- Temporarily remove GMT timezone options as they were incorrect. Recommend selecting a named timezone instead.
+
 ### 3.4.0 (06/01/2021)
 - Updated settings menu! The settings menu has been overhauled to be cleaner, simpler, and easier to use.
 - Dark mode! The settings panel will now display in a dark mode based on your preference set in your operating system.
