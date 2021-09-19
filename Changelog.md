@@ -1,5 +1,14 @@
 ## Changelog
 
+### 3.6.0 (09/19/2021)
+- Weather forecast increased to a maximum of 5 days.
+- Option to hide the current day in the forecast.
+- Weather wind speed can be change between km/s, m/s, mph, and ft/s.
+- Sunrise/set and Moonrise/set times in the weather widget can be shown in 24 hour format. 
+- Fixed display bug in the Cent Browser that made the tab unusable.
+- Fixed background display bug (hopefully)!
+- Added button to support CaretTab on Patreon!
+
 ### 3.5.0 (08/21/2021)
 Special thanks to @Ruandv for work on the COVID-19 widget, binary clock, and other features in this update!!
 
