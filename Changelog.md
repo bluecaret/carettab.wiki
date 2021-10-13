@@ -1,5 +1,8 @@
 ## Changelog
 
+### 3.6.1 (10/12/2021)
+- Fixed background color bug in Cent Browser.
+
 ### 3.6.0 (09/19/2021)
 - Weather forecast increased to a maximum of 5 days.
 - Option to hide the current day in the forecast.
