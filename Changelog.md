@@ -1,5 +1,8 @@
 ## Changelog
 
+### 3.6.2 (10/16/2021)
+- Fixed blank COVID data by updating API call.
+
 ### 3.6.1 (10/12/2021)
 - Fixed background color bug in Cent Browser.
 
