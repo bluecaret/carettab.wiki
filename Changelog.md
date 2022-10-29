@@ -1,5 +1,11 @@
 ## Changelog
 
+### 3.6.3 (10/16/2022)
+- Migrate to manifest v3 to support current Chrome Web Store requirements.
+- Removed Google Analytics
+- Removed search monetization and changed default search to Google.
+- Removed support for Firefox.
+
 ### 3.6.2 (10/16/2021)
 - Fixed blank COVID data by updating API call.
 
