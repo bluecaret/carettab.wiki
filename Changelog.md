@@ -1,5 +1,15 @@
 ## Changelog
 
+### 3.6.4 (11/03/2022)
+- Changed "favicon" permissions to be optional if icons are enabled for Bookmarks Bar or Quick Links.
+- Fixed the "Most Visited" menu so it does not display behind other content.
+- Fixed the text color of "Most Visited" menu when in dark mode.
+- Fixed translation of the "Feels like" text in the weather widget.
+- When importing settings, optional permissions will be requested at time of import if needed.
+- Added Vietnamese translation.
+- Prevent search from running if no search term is provided.
+- Fix weather location search to display the city, region and country to prevent accidentally selecting the incorrect location.
+
 ### 3.6.3 (10/16/2022)
 - Migrate to manifest v3 to support current Chrome Web Store requirements.
 - Removed Google Analytics
