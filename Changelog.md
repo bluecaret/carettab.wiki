@@ -1,5 +1,8 @@
 ## Changelog
 
+### 3.6.5 (12/17/2022)
+- Fixed weather location search. Results were not displaying when only a single location was found.
+
 ### 3.6.4 (11/03/2022)
 - Changed "favicon" permissions to be optional if icons are enabled for Bookmarks Bar or Quick Links.
 - Fixed the "Most Visited" menu so it does not display behind other content.
