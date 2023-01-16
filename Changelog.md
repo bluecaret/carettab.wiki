@@ -1,5 +1,23 @@
 ## Changelog
 
+### 3.7.0 (01/16/2023)
+
+#### New features
+- New Premium Access subscription!
+- New notepad widget (Premium only).
+- New wallpapers from Unsplash.com; get a single photo or display a random daily photo from a list (Premium only).
+- New wallpaper options including contrast, saturation, blur, and scaling (Premium only).
+- New analog clock display options
+- New analog clock face and hand styles (Premium only).
+- New binary clock option for displaying numbers instead of dots.
+- New fonts (Premium only).
+- New settings panel design for easier use and more flexibility for widget settings.
+
+### Fixes and other changes
+- Fixed overlapping widgets preventing clicks.
+- Behind-the-scenes cleanup and improvements.
+- COVID widget has been removed. The data source that was used has been shut down and there is no longer a good source for this data.
+
 ### 3.6.5 (12/17/2022)
 - Fixed weather location search. Results were not displaying when only a single location was found.
 
