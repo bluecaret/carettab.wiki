@@ -1,5 +1,8 @@
 ## Changelog
 
+### 3.7.1 (01/19/2023)
+- Fixed migration of wallpaper from old version to new. Resolves issue where wallpaper wouldn't render on version 3.7.0 after updating.
+
 ### 3.7.0 (01/16/2023)
 
 #### New features
