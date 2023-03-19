@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.9.0 (03/18/2023)
+
+### New features
+- New widget: Loadshedding status for the South African energy crisis (for users in South Africa only).
+- Added option to choose start of fiscal year when using the Quarter option in the date widget.
+
+### Fixes and other changes
+- Fixed issue where some images do not work. This is due to a size limitation in the browser, a message has been reapplied to let you know if an image is too large.
+- Fixed bug where disabling seconds on a clock would prevent you from reenabling it.
+
 ## 3.8.0 (01/24/2023)
 
 ### New features
