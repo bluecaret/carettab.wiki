@@ -1,6 +1,6 @@
 # Changelog
 
-## 4.0.0 (Currently in BETA)
+## 4.0.1 (07/24/2023)
 
 ### New Features
 - Improved settings panel design
@@ -49,6 +49,10 @@
 - Better support website: [carettab.com/help](https://carettab.com/help)
 
 \* Only available with Premium Access
+
+## 4.0.0
+
+Was never published, see v4.0.1 for changes since version 3.9.0
 
 ## 3.9.0 (03/18/2023)
 
