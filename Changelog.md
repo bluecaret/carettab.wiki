@@ -1,5 +1,21 @@
 # Changelog
 
+## 4.0.3 (07/28/2023)
+
+### Bug fixes
+- Fixed language translation of date widget
+- Replaced New Tab icon with a simplified version that responds to light/dark modes.
+- Fixed timezone for time in Tab title
+- Fixed issue where some wallpaper would not apply
+- Fixed alignment of quick links
+- Changed default alignment of quick links
+
+## 4.0.2 (07/27/2023)
+
+### Bug fixes
+- Fixed various bugs with the settings migration from v3. If you have already gotten past the stuck loading screen, you will not notice any changes.
+- Fixed bug with import settings option
+
 ## 4.0.1 (07/24/2023)
 
 ### New Features
