@@ -1,5 +1,29 @@
 # Changelog
 
+## 4.1.0 (08/06/2023)
+
+### New features
+- Added multiple color modes for the settings UI, choose from dark, dark gray, light, or light gray.
+- Added three additional fonts, all based on a 7-segment LED display: "7 segments", "7 segmental digital display", and "Display Free TFB"
+- Added new "Vintage Digits" blueprint using the new segmented font.
+- Added new unit option for placement of widgets. You can now set the position of widgets based on a percentage of the screen.
+- Added a small preview of blueprints so you know what you are getting into.
+- Added a settings shortcut for Global Container Styles and Global Font styles from within a widget's settings.
+- Added ability to copy current global settings to the container or font styles when overriding the global.
+- Backend change to ensure new features are correctly added to existing settings.
+
+### Fixes and other changes
+- Fixed: Todo widget label toggle wasn't toggling.
+- Fixed: Todo widget font setting was not applying.
+- Fixed: better error handling for version 3.x migration for those still experiencing the stuck loading screen.
+- Fixed: Sync issue where a new install on a different machine will be stuck on the welcome page after settings have synced potentially leading to a loss of settings.
+- Fixed: The 90's fever dream blueprint had the incorrect weather layout set.
+- Many changes to the Chinese translation (thank you @future93)
+
+## 4.0.4 (07/29/2023)
+
+- Fix for migration process from v3 to v4.
+
 ## 4.0.3 (07/28/2023)
 
 ### Bug fixes
