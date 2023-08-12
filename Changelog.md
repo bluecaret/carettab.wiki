@@ -8,7 +8,7 @@
 - Fixed: Added error handling when weather data is unavailable
 - Fixed: Quick Links may not move overflow links to the "more" menu correctly
 
-## Known bugs
+### Known bugs
 - Bug: Weather data not downloading - I've discovered a problem with weather not loading correctly around 8PM PST every night. I haven't found a fix but am looking into it. It appears to only be an issue for about 1 hour at that time each night so far.
 
 ## 4.1.0 (08/06/2023)
