@@ -1,5 +1,25 @@
 # Changelog
 
+## 4.2.0 (10/21/2023)
+
+### New features
+- New: Dynamic scaling is back and better! Size individual widgets based on the browser screen size.
+- New: Widget container and font settings are all available in the free plan, no Premium needed.
+- New: You can now filter the widget list when adding widgets.
+- Added: IFrame widget for embedding websites on the New Tab.
+- Added: Breathing Exercise tool in the toolbar. Requires Premium Access.
+- Added: Snake game widget. Requires Premium Access.
+- Added: Fidget toy widget. Requires Premium Access.
+
+### Fixes and other changes
+- Fixed: Meridiem in digital clock would be stuck on AM depending on the selected language.
+- Fixed: Multiple spaces now allowed in the Quote and Text widgets.
+- Fixed: Various translation bugs.
+- Weather widget has a maximum number of widgets allowed to avoid API abuse.
+- Fixed: The warning about the weather failing to update was too obtrusive.
+- Fixed: Incorrect favicon was showing depending on theme.
+- Fixed: Weather container styles not applying correctly.
+
 ## 4.1.1 (08/11/2023)
 
 ### Fixes and other changes
