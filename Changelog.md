@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.3.0 (11/25/2023)
+
+### New features
+- New: Countdown widget
+
 ## 4.2.0 (10/21/2023)
 
 ### New features
