@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.4.0 (12/17/2023)
+
+### New features
+- All Premium Access features are now available for free
+
 ## 4.3.0 (11/25/2023)
 
 ### New features
