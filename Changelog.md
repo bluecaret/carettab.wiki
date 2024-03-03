@@ -1,5 +1,15 @@
 # Changelog
 
+## 4.5.0 (03/02/2024)
+
+### New features
+- Added a new blueprint, "Futuristic Minimal Dash".
+
+### New features
+- All Premium Access features are now available for free
+- Fixed: Two-digit week number for date widget was not working.
+- Translation fixes.
+
 ## 4.4.0 (12/17/2023)
 
 ### New features
