@@ -6,7 +6,7 @@
 - Added a new blueprint, "Futuristic Minimal Dash".
 
 ### New features
-- All Premium Access features are now available for free
+- Improved display of widget position and size settings to make them more intuitive.
 - Fixed: Two-digit week number for date widget was not working.
 - Translation fixes.
 
