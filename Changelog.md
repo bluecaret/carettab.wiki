@@ -5,7 +5,7 @@
 ### New features
 - Added a new blueprint, "Futuristic Minimal Dash".
 
-### New features
+### Fixes and other changes
 - Improved display of widget position and size settings to make them more intuitive.
 - Fixed: Two-digit week number for date widget was not working.
 - Translation fixes.
