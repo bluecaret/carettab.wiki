@@ -1,5 +1,18 @@
 # Changelog
 
+## 4.6.0 (10/04/2024)
+
+### New features
+- Wallpapers can now be any file size! You will still receive a warning message if the file is large saying that it can affect performance, but the wallpaper will apply regardless.
+- Added additional "special links" to Quick Links include downloads page, extensions page, browser inspect, browser flags, browser settings, browser about.
+
+### Fixes and other changes
+- Changed weather forecast days to be capped at 3 days instead of 5. This allows me to use a lower tier plan for the weather API so I don't have to eat the costs for the data since I'm not making money on CaretTab anymore.
+- Changed general API used to reduce costs
+- Adjusted some links to CaretTab's homepage.
+- Fixed: Quick links set to a vertical list had an issue where the last link in the list would always display in the more menu even if it has room.
+- Translation fixes.
+
 ## 4.5.0 (03/02/2024)
 
 ### New features
