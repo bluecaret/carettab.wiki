@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.7.0 (01/19/2025)
+
+### Fixes and other changes
+- SEARCH BAR CHANGES: Due to restrictions by Google Chrome, CaretTab can no longer provide a custom search experience. CaretTab is now limited to only being able to search the default search engine that is set in your browser settings (the same engine that is used when you search from the browser address bar). I apologize for this inconvenience, however it was either this or CaretTab gets removed from the web store by Google.
+- Fixed styling bug in settings.
+- Fixed missing suffix label on date widget.
+
 ## 4.6.0 (10/04/2024)
 
 ### New features
